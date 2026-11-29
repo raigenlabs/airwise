@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+:root {
+  --aw-bg: #f8fafc;
+  --aw-surface: #ffffff;
+  --aw-surface-muted: #f1f5f9;
+  --aw-border: #64748b;
+  --aw-divider: #cbd5e1;
+  --aw-text: #0f172a;
+  --aw-text-muted: #475569;
+  --aw-accent: #0f766e;
+  --aw-accent-hover: #115e59;
+  --aw-accent-text: #ffffff;
+  --aw-focus: #1d4ed8;
+  --aw-danger-bg: #fef2f2;
+  --aw-danger-text: #991b1b;
+  --aw-danger-border: #dc2626;
+
+  --aw-aqi-good-bg: #ecfdf5;
+  --aw-aqi-good-text: #065f46;
+  --aw-aqi-good-border: #047857;
+
+  --aw-aqi-moderate-bg: #fefce8;
+  --aw-aqi-moderate-text: #713f12;
+  --aw-aqi-moderate-border: #a16207;
+
+  --aw-aqi-usg-bg: #fff7ed;
+  --aw-aqi-usg-text: #9a3412;
+  --aw-aqi-usg-border: #c2410c;
+
+  --aw-aqi-unhealthy-bg: #fef2f2;
+  --aw-aqi-unhealthy-text: #991b1b;
+  --aw-aqi-unhealthy-border: #b91c1c;
+
+  --aw-aqi-very-unhealthy-bg: #faf5ff;
+  --aw-aqi-very-unhealthy-text: #6b21a8;
+  --aw-aqi-very-unhealthy-border: #7e22ce;
+
+  --aw-aqi-hazardous-bg: #450a0a;
+  --aw-aqi-hazardous-text: #fef2f2;
+  --aw-aqi-hazardous-border: #450a0a;
+}
+
+html {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--aw-bg);
+  color: var(--aw-text);
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  background-color: var(--aw-bg);
+  color: var(--aw-text);
+}
+
+:focus-visible {
+  outline: 3px solid var(--aw-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+}
